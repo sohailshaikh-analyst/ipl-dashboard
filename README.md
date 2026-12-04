@@ -31,7 +31,7 @@ LinkedIn post: (https://lnkd.in/p/d6WFMGDA)
 - Handled missing values
 - Cleaned venue names (merged duplicates such as "Wankhede Stadium, Mumbai")
 
-Notebook: `[IPL_Cleaning.ipynb](IPL_Cleaning.ipynb)`
+Notebook: [IPL_Cleaning.ipynb](IPL_Cleaning.ipynb)
 
 ## Dataset
 IPL Complete Dataset (2008-2024) on Kaggle by patrickb1912 (ball-by-ball source: Cricsheet). The data files are not included here because of their size.
