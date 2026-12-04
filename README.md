@@ -7,7 +7,7 @@ LinkedIn post: (https://lnkd.in/p/d6WFMGDA)
 ## Dashboard
 ![Overview](overview.png)
 ![Teams](teams.png)
-![Players](players.png)
+![Players](players.png..png)
 
 ## Pages
 - **Overview**: total matches, runs, sixes, top team, team-wise wins, season-wise runs, top run scorers and the toss vs match win split
